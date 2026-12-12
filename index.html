@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Deutsch Akademie — A1–B2</title>
+<style>
+:root{--bg:#f4f6fb;--paper:#fff;--ink:#17243a;--muted:#718096;--blue:#315efb;--pale:#edf1ff;--green:#12845d;--line:#e6eaf1;--red:#c34d4d}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}.nav{max-width:1180px;margin:auto;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px}.brand{font-weight:900;font-size:19px;letter-spacing:-.6px}.brand span{color:var(--blue)}.nav small{color:var(--muted)}main{max-width:1180px;margin:26px auto;padding:0 20px 50px}.hero{background:linear-gradient(120deg,#172d62,#315efb);color:white;border-radius:22px;padding:27px 30px;display:flex;justify-content:space-between;align-items:center;gap:20px}.hero h1{font-size:clamp(27px,4vw,39px);line-height:1.1;margin:7px 0 10px}.hero p{color:#dbe4ff;margin:0;max-width:650px}.eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:1.5px;color:#b9c9ff;font-weight:800}.heroStat{background:#ffffff19;border:1px solid #ffffff35;border-radius:15px;padding:13px 18px;min-width:120px;text-align:center}.heroStat b{font-size:28px;display:block}.heroStat small{color:#e0e7ff}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0}.tab,.chip{border:1px solid var(--line);background:#fff;color:#5d6b82;border-radius:999px;padding:9px 14px;cursor:pointer;font-weight:650}.tab.active,.chip.active{background:var(--pale);border-color:#cbd6ff;color:var(--blue)}.tab.special{border-color:#f0d7a2}.tab.special.active{background:#fff5df;color:#8b5a00;border-color:#e8c77e}.section{display:none}.section.active{display:block}.head{display:flex;justify-content:space-between;align-items:end;gap:10px;margin:24px 0 13px}.head h2{margin:0;font-size:22px}.head p{margin:3px 0 0;color:var(--muted);font-size:13px}.levels{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.level{background:#fff;border:1px solid var(--line);border-radius:15px;padding:14px;text-align:left;cursor:pointer}.level.active{border:2px solid var(--blue);background:var(--pale);padding:13px}.level b{display:block;font-size:23px}.level small{color:var(--muted)}.bar{height:6px;background:#edf0f5;border-radius:9px;margin-top:9px;overflow:hidden}.bar i{display:block;height:100%;background:#20a77a}.layout{display:grid;grid-template-columns:1.2fr .8fr;gap:15px;margin-top:16px}.panel{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px;min-width:0}.panel h3{margin:0 0 4px;font-size:17px}.muted{color:var(--muted);font-size:13px;margin:0 0 13px}.filters{display:flex;gap:7px;flex-wrap:wrap;margin:10px 0}.searchrow{display:flex;gap:8px;margin:10px 0}.searchrow input,.field{width:100%;border:1px solid var(--line);border-radius:10px;padding:10px 12px;font:inherit;min-width:0}.list{display:grid;gap:7px;max-height:490px;overflow:auto}.entry{display:flex;justify-content:space-between;gap:8px;align-items:center;border:1px solid var(--line);border-radius:11px;padding:10px 11px}.entry strong{font-size:15px}.entry small{display:block;color:var(--muted)}.actions{display:flex;gap:4px;flex-shrink:0}.mini{border:0;background:#f1f4f9;border-radius:8px;padding:7px 9px;cursor:pointer}.mini:hover{background:var(--pale)}.btn{border:0;background:var(--blue);color:#fff;border-radius:10px;padding:10px 14px;font-weight:750;cursor:pointer}.btn.secondary{background:#eef1f7;color:#34435b}.btn.green{background:#e5f8f0;color:#08794f}.btn:disabled{opacity:.45}.flash{background:linear-gradient(145deg,#f1f4ff,#fff);border:1px solid #dfe6ff;border-radius:15px;min-height:180px;padding:20px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;cursor:pointer}.flash h2{font-size:30px;margin:8px 0 2px}.flash p{margin:0;color:var(--muted)}.controls{display:flex;gap:7px;justify-content:center;flex-wrap:wrap;margin-top:10px}.question{font-size:20px;font-weight:800;margin:14px 0}.answers{display:grid;gap:7px}.answer{background:white;border:1px solid var(--line);border-radius:10px;padding:10px;text-align:left;cursor:pointer}.answer.correct{background:#eaf9f2;border-color:#75cba4}.answer.wrong{background:#fff0f0;border-color:#e5a0a0}.feedback{min-height:24px;font-weight:700;font-size:13px;margin-top:7px}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}.stat{background:#f7f9fc;padding:13px;border-radius:12px}.stat b{display:block;font-size:23px}.stat small{color:var(--muted)}.verbTable{width:100%;border-collapse:collapse;font-size:14px}.verbTable th,.verbTable td{padding:10px 8px;text-align:left;border-bottom:1px solid var(--line)}.verbTable th{color:var(--muted);font-size:12px}.verbTable tr:last-child td{border-bottom:0}.daily{display:grid;gap:10px}.task{display:flex;gap:11px;align-items:flex-start;border:1px solid var(--line);padding:12px;border-radius:12px}.task input{margin-top:5px;accent-color:var(--green)}.task.done{background:#f0faf5}.task b{display:block}.task small{color:var(--muted)}.note{background:#fff8e9;border:1px solid #f1dfb8;padding:12px;border-radius:11px;color:#75521a;font-size:13px}.empty{padding:20px;text-align:center;color:var(--muted)}footer{text-align:center;color:var(--muted);font-size:12px;margin:25px 0}
+@media(max-width:800px){.layout{grid-template-columns:1fr}.hero{align-items:flex-start;flex-direction:column}.heroStat{width:100%;text-align:left}.levels{grid-template-columns:repeat(2,1fr)}.stats{grid-template-columns:repeat(2,1fr)}.nav small{display:none}}
+@media(max-width:420px){main{padding:0 12px 35px}.hero{padding:22px}.entry{align-items:flex-start}.verbTable{font-size:12px}.verbTable th,.verbTable td{padding:8px 4px}}
+</style></head>
+<body>
+<header><div class="nav"><div class="brand">✦ Deutsch <span>Akademie</span></div><small>Українська база · A1—B2</small></div></header>
+<main>
+<section class="hero"><div><div class="eyebrow">Твій особистий мовний тренажер</div><h1>Німецька — крок за кроком.</h1><p>Тематична лексика, неправильні дієслова, картки, тести та щоденна практика. Обирай рівень і навчайся у власному темпі.</p></div><div class="heroStat"><b id="totalKnown">0</b><small>вивчених слів</small></div></section>
+<nav class="tabs">
+<button class="tab active" data-tab="vocab">📚 Словник</button><button class="tab" data-tab="verbs">⚡ Неправильні дієслова</button><button class="tab" data-tab="practice">🧠 Практика</button><button class="tab" data-tab="daily">📅 Щоденний план</button><button class="tab" data-tab="progress">📈 Прогрес</button>
+</nav>
+<section id="vocab" class="section active">
+<div class="head"><div><h2>Словник за рівнями</h2><p>Обирай рівень і тему або шукай потрібне слово.</p></div></div>
+<div class="levels" id="levels"></div>
+<div class="layout"><div class="panel"><h3 id="dictTitle">Слова A1</h3><p class="muted">Натисни 🔊, щоб прослухати німецьку вимову.</p><div class="searchrow"><input id="search" placeholder="Пошук німецькою або українською…"></div><div class="filters" id="topics"></div><div class="list" id="wordList"></div></div>
+<div class="panel"><h3>Картка слова</h3><p class="muted">Спробуй згадати переклад до того, як відкриєш відповідь.</p><div class="flash" id="flash"><small id="flashHint">НІМЕЦЬКЕ СЛОВО</small><h2 id="flashWord">Guten Tag</h2><p id="flashSub">Натисни «Показати переклад»</p></div><div class="controls"><button class="btn secondary" id="prev">←</button><button class="btn" id="flip">Показати переклад</button><button class="btn secondary" id="next">→</button></div><div class="note" style="margin-top:16px">Порада: вчи іменники разом з артиклем (der, die, das) та одразу запам'ятовуй множину.</div></div></div>
+</section>
+<section id="verbs" class="section">
+<div class="head"><div><h2>Неправильні дієслова (starke & unregelmäßige Verben)</h2><p>Три основні форми: Infinitiv · Präteritum · Partizip II.</p></div></div>
+<div class="panel"><div class="searchrow"><input id="verbSearch" placeholder="Знайти дієслово або переклад…"></div><div class="filters" id="verbFilters"><button class="chip active" data-vfilter="Усі">Усі</button><button class="chip" data-vfilter="A1–A2">A1–A2</button><button class="chip" data-vfilter="B1–B2">B1–B2</button><button class="chip" data-vfilter="Вибрані">★ Вибрані</button></div><div style="overflow:auto"><table class="verbTable"><thead><tr><th>Infinitiv</th><th>Präteritum</th><th>Partizip II</th><th>Переклад</th><th></th></tr></thead><tbody id="verbRows"></tbody></table></div><p class="muted" style="margin-top:12px">Порада: Partizip II найчастіше використовується з haben або sein у Perfekt. Вибір допоміжного дієслова залежить від конкретного дієслова.</p></div>
+</section>
+<section id="practice" class="section">
+<div class="head"><div><h2>Перевір себе</h2><p>Короткий тест із лексики вибраного рівня.</p></div></div>
+<div class="panel" style="max-width:680px"><div class="muted" id="quizLevel">Рівень A1</div><div class="question" id="question">Що означає слово?</div><div class="answers" id="answers"></div><div class="feedback" id="feedback"></div><button class="btn" id="nextQuestion" style="margin-top:10px">Наступне питання →</button></div>
+</section>
+<section id="daily" class="section">
+<div class="head"><div><h2>План на сьогодні</h2><p>Невеликі регулярні заняття ефективніші за рідкісні довгі марафони.</p></div></div>
+<div class="panel" style="max-width:720px"><div class="daily" id="dailyTasks"></div><p class="muted" id="dailyProgress" style="margin-top:13px"></p><button class="btn secondary" id="resetDaily">Скинути відмітки на сьогодні</button></div>
+</section>
+<section id="progress" class="section">
+<div class="head"><div><h2>Твій прогрес</h2><p>Дані зберігаються локально в цьому браузері.</p></div></div>
+<div class="panel"><div class="stats"><div class="stat"><b id="sKnown">0</b><small>Вивчені слова</small></div><div class="stat"><b id="sFav">0</b><small>У вибраному</small></div><div class="stat"><b id="sQuiz">0</b><small>Правильні відповіді</small></div><div class="stat"><b id="sStreak">0/4</b><small>Завдання сьогодні</small></div></div><div class="head"><div><h2>Прогрес за рівнями</h2></div></div><div id="levelProgress"></div><p class="note">Це навчальний тренажер, а не офіційний тест Goethe або telc. Словникові списки можна поступово розширювати; переклад і контекст окремих слів можуть залежати від ситуації.</p></div>
+</section>
+<footer>Deutsch Akademie · Вивчай щодня, повторюй регулярно 💙</footer>
+</main>
+<script>
+/* Словникові записи: тема|німецьке слово|український переклад|приклад|переклад прикладу */
+const raw={
+A1:`Привітання|Hallo|привіт|Hallo, wie geht es dir?|Привіт, як ти?
+Привітання|Guten Morgen|доброго ранку|Guten Morgen, Frau Müller.|Доброго ранку, пані Мюллер.
+Привітання|Guten Abend|добрий вечір|Guten Abend zusammen.|Добрий вечір усім.
+Привітання|Auf Wiedersehen|до побачення|Auf Wiedersehen und bis bald!|До побачення і до зустрічі!
+Знайомство|heißen|називатися|Ich heiße Olena.|Мене звати Олена.
+Знайомство|kommen aus|бути родом із|Ich komme aus der Ukraine.|Я з України.
+Знайомство|wohnen|мешкати|Ich wohne in Berlin.|Я мешкаю в Берліні.
+Знайомство|sprechen|говорити|Ich spreche ein bisschen Deutsch.|Я трохи говорю німецькою.
+Сім'я|die Familie|сім'я|Meine Familie ist groß.|Моя сім'я велика.
+Сім'я|die Mutter|мати|Meine Mutter arbeitet heute.|Моя мама сьогодні працює.
+Сім'я|der Vater|батько|Mein Vater kocht gern.|Мій тато любить готувати.
+Сім'я|die Schwester|сестра|Meine Schwester ist älter.|Моя сестра старша.
+Сім'я|der Bruder|брат|Mein Bruder spielt Fußball.|Мій брат грає у футбол.
+Їжа|das Brot|хліб|Ich kaufe frisches Brot.|Я купую свіжий хліб.
+Їжа|das Wasser|вода|Ein Glas Wasser, bitte.|Склянку води, будь ласка.
+Їжа|der Apfel|яблуко|Der Apfel ist rot.|Яблуко червоне.
+Їжа|die Milch|молоко|Die Milch steht im Kühlschrank.|Молоко стоїть у холодильнику.
+Їжа|essen|їсти|Wir essen um zwölf Uhr.|Ми їмо о дванадцятій.
+Їжа|trinken|пити|Ich trinke gern Tee.|Я люблю пити чай.
+Дім|das Haus|будинок|Das Haus hat einen Garten.|У будинку є сад.
+Дім|die Wohnung|квартира|Unsere Wohnung ist klein.|Наша квартира маленька.
+Дім|das Zimmer|кімната|Mein Zimmer ist hell.|Моя кімната світла.
+Дім|der Tisch|стіл|Das Buch liegt auf dem Tisch.|Книжка лежить на столі.
+Дім|der Stuhl|стілець|Der Stuhl ist bequem.|Стілець зручний.
+Дім|die Tür|двері|Bitte schließen Sie die Tür.|Будь ласка, зачиніть двері.
+Час і числа|heute|сьогодні|Heute lerne ich Deutsch.|Сьогодні я вчу німецьку.
+Час і числа|morgen|завтра|Morgen habe ich frei.|Завтра я вільний.
+Час і числа|gestern|учора|Gestern war ich zu Hause.|Учора я був удома.
+Час і числа|die Woche|тиждень|Eine Woche hat sieben Tage.|Тиждень має сім днів.
+Час і числа|die Uhr|годинник; година|Wie spät ist es?|Котра година?
+Місто|der Bahnhof|вокзал|Der Bahnhof ist im Zentrum.|Вокзал у центрі.
+Місто|die Straße|вулиця|Die Straße ist sehr lang.|Вулиця дуже довга.
+Місто|der Supermarkt|супермаркет|Der Supermarkt ist geöffnet.|Супермаркет відчинений.
+Місто|links|ліворуч|Gehen Sie hier links.|Ідіть тут ліворуч.
+Місто|rechts|праворуч|Die Bank ist rechts.|Банк праворуч.
+Дієслова|machen|робити|Was machst du heute?|Що ти сьогодні робиш?
+Дієслова|lernen|вчитися|Wir lernen neue Wörter.|Ми вчимо нові слова.
+Дієслова|arbeiten|працювати|Sie arbeitet im Büro.|Вона працює в офісі.
+Дієслова|kaufen|купувати|Ich kaufe Gemüse.|Я купую овочі.
+Дієслова|brauchen|потребувати|Ich brauche deine Hilfe.|Мені потрібна твоя допомога.
+Прикметники|gut|добрий; хороший|Das ist eine gute Idee.|Це хороша ідея.
+Прикметники|schön|гарний|Der Park ist sehr schön.|Парк дуже гарний.
+Прикметники|klein|маленький|Das Kind ist noch klein.|Дитина ще маленька.
+Прикметники|groß|великий; високий|Berlin ist eine große Stadt.|Берлін — велике місто.
+Прикметники|müde|втомлений|Ich bin heute müde.|Я сьогодні втомлений.`,
+A2:`Подорожі|die Fahrkarte|квиток|Ich brauche eine Fahrkarte nach Köln.|Мені потрібен квиток до Кельна.
+Подорожі|die Verspätung|запізнення|Der Zug hat zehn Minuten Verspätung.|Потяг запізнюється на десять хвилин.
+Подорожі|umsteigen|робити пересадку|In Hamburg müssen wir umsteigen.|У Гамбурзі нам треба зробити пересадку.
+Подорожі|die Unterkunft|житло; помешкання|Wir suchen eine günstige Unterkunft.|Ми шукаємо недороге житло.
+Подорожі|die Reise|подорож|Die Reise dauert drei Stunden.|Подорож триває три години.
+Здоров'я|die Gesundheit|здоров'я|Gesundheit ist sehr wichtig.|Здоров'я дуже важливе.
+Здоров'я|die Kopfschmerzen|головний біль|Ich habe seit gestern Kopfschmerzen.|У мене з учора болить голова.
+Здоров'я|die Untersuchung|обстеження|Die Untersuchung findet morgen statt.|Обстеження відбудеться завтра.
+Здоров'я|die Apotheke|аптека|Die Apotheke ist neben dem Arzt.|Аптека поруч із лікарем.
+Здоров'я|sich erholen|відпочивати; відновлюватися|Am Wochenende erhole ich mich.|На вихідних я відпочиваю.
+Робота|die Bewerbung|заявка на роботу|Ich schreibe eine Bewerbung.|Я пишу заявку на роботу.
+Робота|der Lebenslauf|резюме|Mein Lebenslauf ist aktuell.|Моє резюме актуальне.
+Робота|verdienen|заробляти|Sie verdient genug Geld.|Вона заробляє достатньо грошей.
+Робота|die Erfahrung|досвід|Er hat viel Erfahrung.|Він має великий досвід.
+Робота|das Gespräch|розмова; співбесіда|Morgen habe ich ein Gespräch.|Завтра в мене співбесіда.
+Покупки|umtauschen|обмінювати|Kann ich die Jacke umtauschen?|Чи можу я обміняти куртку?
+Покупки|die Quittung|чек|Haben Sie noch die Quittung?|У вас ще є чек?
+Покупки|günstig|недорогий; вигідний|Dieses Angebot ist günstig.|Ця пропозиція вигідна.
+Покупки|die Größe|розмір|Haben Sie das in Größe M?|У вас є це в розмірі M?
+Покупки|ausverkauft|розпроданий|Der Artikel ist leider ausverkauft.|На жаль, товар розпроданий.
+Навчання|die Prüfung|іспит|Ich bereite mich auf die Prüfung vor.|Я готуюся до іспиту.
+Навчання|bestehen|складати успішно|Sie hat die Prüfung bestanden.|Вона успішно склала іспит.
+Навчання|die Hausaufgabe|домашнє завдання|Die Hausaufgabe ist nicht schwer.|Домашнє завдання нескладне.
+Навчання|wiederholen|повторювати|Wir wiederholen die Grammatik.|Ми повторюємо граматику.
+Побут|aufräumen|прибирати|Ich muss mein Zimmer aufräumen.|Мені треба прибрати кімнату.
+Побут|die Einladung|запрошення|Danke für die Einladung.|Дякую за запрошення.
+Побут|sich kümmern um|піклуватися про|Sie kümmert sich um die Kinder.|Вона піклується про дітей.
+Побут|die Nachbarschaft|сусідство|Die Nachbarschaft ist ruhig.|Район тихий.
+Природа|die Umwelt|довкілля|Wir müssen die Umwelt schützen.|Ми повинні захищати довкілля.
+Природа|der Müll|сміття|Bitte trenne den Müll.|Будь ласка, сортуй сміття.
+Природа|die Landschaft|краєвид; ландшафт|Die Landschaft ist wunderschön.|Краєвид неймовірно гарний.`,
+B1:`Думки|die Meinung|думка|Meiner Meinung nach ist das sinnvoll.|На мою думку, це доцільно.
+Думки|überzeugen|переконувати|Das Argument hat mich überzeugt.|Цей аргумент мене переконав.
+Думки|zustimmen|погоджуватися|Ich kann dir nur teilweise zustimmen.|Я можу погодитися з тобою лише частково.
+Думки|ablehnen|відхиляти; відмовляти|Der Vorschlag wurde abgelehnt.|Пропозицію відхилили.
+Суспільство|die Verantwortung|відповідальність|Jeder trägt Verantwortung.|Кожен несе відповідальність.
+Суспільство|die Entwicklung|розвиток|Die Entwicklung ist positiv.|Розвиток позитивний.
+Суспільство|die Voraussetzung|передумова|Das ist eine wichtige Voraussetzung.|Це важлива передумова.
+Суспільство|die Bevölkerung|населення|Die Bevölkerung wächst langsam.|Населення повільно зростає.
+Робота|die Fähigkeit|здібність; навичка|Kommunikation ist eine wichtige Fähigkeit.|Комунікація — важлива навичка.
+Робота|sich bewerben um|подавати заявку на|Ich bewerbe mich um eine Stelle.|Я подаю заявку на посаду.
+Робота|die Arbeitsbedingungen|умови праці|Die Arbeitsbedingungen sind gut.|Умови праці хороші.
+Робота|die Weiterbildung|підвищення кваліфікації|Weiterbildung eröffnet neue Chancen.|Підвищення кваліфікації відкриває нові можливості.
+Проблеми|die Lösung|рішення|Wir müssen eine Lösung finden.|Ми повинні знайти рішення.
+Проблеми|vermeiden|уникати|Man sollte unnötige Fehler vermeiden.|Слід уникати непотрібних помилок.
+Проблеми|die Ursache|причина|Wir kennen die Ursache noch nicht.|Ми ще не знаємо причини.
+Проблеми|die Folge|наслідок|Das kann ernste Folgen haben.|Це може мати серйозні наслідки.
+Медіа|die Nachricht|новина; повідомлення|Ich habe eine interessante Nachricht gelesen.|Я прочитав цікаву новину.
+Медіа|die Sendung|передача|Die Sendung beginnt um acht.|Передача починається о восьмій.
+Медіа|berichten über|повідомляти про|Die Zeitung berichtet über das Ereignis.|Газета повідомляє про подію.
+Медіа|die Quelle|джерело|Prüfe bitte die Quelle.|Будь ласка, перевір джерело.
+Навчання|die Kenntnisse|знання|Gute Sprachkenntnisse sind hilfreich.|Хороші мовні знання корисні.
+Навчання|die Voraussetzung|умова; передумова|Erfahrung ist keine Voraussetzung.|Досвід не є обов'язковою умовою.
+Навчання|sich verbessern|покращуватися|Mein Deutsch hat sich verbessert.|Моя німецька покращилася.
+Емоції|enttäuscht|розчарований|Ich bin von dem Ergebnis enttäuscht.|Я розчарований результатом.
+Емоції|die Begeisterung|захоплення|Ihre Begeisterung ist ansteckend.|Її захоплення заразливе.
+Емоції|sich Sorgen machen|хвилюватися|Mach dir keine Sorgen!|Не хвилюйся!`,
+B2:`Аргументація|allerdings|однак; щоправда|Die Idee ist gut, allerdings ziemlich teuer.|Ідея хороша, однак досить дорога.
+Аргументація|folglich|отже; внаслідок цього|Die Nachfrage steigt, folglich steigen die Preise.|Попит зростає, отже зростають ціни.
+Аргументація|demzufolge|відповідно; отже|Demzufolge müssen wir den Plan ändern.|Відповідно, ми маємо змінити план.
+Аргументація|dennoch|попри це; все ж|Es regnete, dennoch gingen wir spazieren.|Йшов дощ, проте ми пішли гуляти.
+Економіка|die Auswirkung|вплив; наслідок|Die Auswirkungen sind deutlich zu erkennen.|Наслідки чітко помітні.
+Економіка|die Maßnahme|захід; міра|Die Maßnahme soll Kosten senken.|Цей захід має знизити витрати.
+Економіка|die Nachfrage|попит|Die Nachfrage nach Wohnraum steigt.|Попит на житло зростає.
+Економіка|die Einnahmen|надходження; доходи|Die Einnahmen sind gesunken.|Доходи знизилися.
+Екологія|nachhaltig|сталий; екологічно відповідальний|Wir brauchen nachhaltige Lösungen.|Нам потрібні сталі рішення.
+Екологія|die Ressource|ресурс|Wasser ist eine wichtige Ressource.|Вода — важливий ресурс.
+Екологія|der Verbrauch|споживання|Der Energieverbrauch muss sinken.|Споживання енергії має зменшитися.
+Екологія|die Klimaveränderung|зміна клімату|Die Klimaveränderung betrifft alle.|Зміна клімату стосується всіх.
+Офіційна мова|berücksichtigen|враховувати|Wir müssen alle Faktoren berücksichtigen.|Ми повинні врахувати всі чинники.
+Офіційна мова|die Angelegenheit|справа; питання|Ich kümmere mich um diese Angelegenheit.|Я займуся цим питанням.
+Офіційна мова|die Vereinbarung|домовленість; угода|Wir haben eine Vereinbarung getroffen.|Ми досягли домовленості.
+Офіційна мова|gewährleisten|гарантувати; забезпечувати|Die Sicherheit muss gewährleistet sein.|Безпека має бути гарантована.
+Абстрактні поняття|die Herausforderung|виклик|Das ist eine große Herausforderung.|Це великий виклик.
+Абстрактні поняття|die Erkenntnis|усвідомлення; висновок|Diese Erkenntnis ist besonders wichtig.|Цей висновок особливо важливий.
+Абстрактні поняття|die Voraussetzung|передумова|Vertrauen ist eine Voraussetzung für Zusammenarbeit.|Довіра — передумова співпраці.
+Абстрактні поняття|die Fähigkeit|здатність|Kritisches Denken ist eine wichtige Fähigkeit.|Критичне мислення — важлива здатність.
+Наука й техніка|die Forschung|дослідження; наука|Die Forschung macht Fortschritte.|Наукові дослідження просуваються вперед.
+Наука й техніка|die Anwendung|застосування|Die Anwendung ist einfach.|Застосування просте.
+Наука й техніка|die Entwicklung|розробка; розвиток|Die technische Entwicklung ist schnell.|Технічний розвиток швидкий.
+Наука й техніка|zuverlässig|надійний|Das System funktioniert zuverlässig.|Система працює надійно.`
+};
+const vocab={};for(const [lev,txt] of Object.entries(raw)){vocab[lev]=txt.split('\n').map(line=>{let [topic,de,uk,ex,exuk]=line.split('|');return {level:lev,topic,de,uk,ex,exuk}})}
+const verbs=[
+["sein","war","ist gewesen","бути","A1–A2"],["haben","hatte","hat gehabt","мати","A1–A2"],["werden","wurde","ist geworden","ставати; бути (у майбутньому часі)","A1–A2"],["gehen","ging","ist gegangen","йти","A1–A2"],["kommen","kam","ist gekommen","приходити","A1–A2"],["fahren","fuhr","ist gefahren","їхати","A1–A2"],["laufen","lief","ist gelaufen","бігти; ходити","A1–A2"],["sehen","sah","hat gesehen","бачити","A1–A2"],["lesen","las","hat gelesen","читати","A1–A2"],["schreiben","schrieb","hat geschrieben","писати","A1–A2"],["sprechen","sprach","hat gesprochen","говорити","A1–A2"],["essen","aß","hat gegessen","їсти","A1–A2"],["trinken","trank","hat getrunken","пити","A1–A2"],["nehmen","nahm","hat genommen","брати","A1–A2"],["geben","gab","hat gegeben","давати","A1–A2"],["finden","fand","hat gefunden","знаходити","A1–A2"],["bleiben","blieb","ist geblieben","залишатися","A1–A2"],["schlafen","schlief","hat geschlafen","спати","A1–A2"],["helfen","half","hat geholfen","допомагати","A1–A2"],["treffen","traf","hat getroffen","зустрічати","A1–A2"],["tragen","trug","hat getragen","нести; носити","A1–A2"],["waschen","wusch","hat gewaschen","мити","A1–A2"],["vergessen","vergaß","hat vergessen","забувати","A1–A2"],["verlieren","verlor","hat verloren","губити; програвати","A1–A2"],["beginnen","begann","hat begonnen","починати","A1–A2"],["gewinnen","gewann","hat gewonnen","вигравати","A1–A2"],["denken","dachte","hat gedacht","думати","A1–A2"],["bringen","brachte","hat gebracht","приносити","A1–A2"],["wissen","wusste","hat gewusst","знати (факт)","A1–A2"],["kennen","kannte","hat gekannt","знати (бути знайомим)","A1–A2"],["tun","tat","hat getan","робити","A1–A2"],["liegen","lag","hat gelegen","лежати","A1–A2"],["stehen","stand","hat gestanden","стояти","A1–A2"],["sitzen","saß","hat gesessen","сидіти","A1–A2"],["rufen","rief","hat gerufen","кликати; телефонувати","A1–A2"],["ziehen","zog","ist/hat gezogen","тягнути; переїжджати","A1–A2"],["fallen","fiel","ist gefallen","падати","A1–A2"],["halten","hielt","hat gehalten","тримати; зупиняти","A1–A2"],["lassen","ließ","hat gelassen","дозволяти; залишати","A1–A2"],["schließen","schloss","hat geschlossen","зачиняти","A1–A2"],["steigen","stieg","ist gestiegen","підніматися","A1–A2"],
+["entscheiden","entschied","hat entschieden","вирішувати","B1–B2"],["empfehlen","empfahl","hat empfohlen","рекомендувати","B1–B2"],["erkennen","erkannte","hat erkannt","розпізнавати; усвідомлювати","B1–B2"],["erscheinen","erschien","ist erschienen","з'являтися; виходити (про видання)","B1–B2"],["entstehen","entstand","ist entstanden","виникати","B1–B2"],["gelingen","gelang","ist gelungen","вдаватися","B1–B2"],["gelten","galt","hat gegolten","вважатися; бути чинним","B1–B2"],["genießen","genoss","hat genossen","насолоджуватися","B1–B2"],["greifen","griff","hat gegriffen","хапати","B1–B2"],["leiden","litt","hat gelitten","страждати","B1–B2"],["meiden","mied","hat gemieden","уникати","B1–B2"],["messen","maß","hat gemessen","вимірювати","B1–B2"],["raten","riet","hat geraten","радити; вгадувати","B1–B2"],["schaffen","schuf","hat geschaffen","створювати","B1–B2"],["schieben","schob","hat geschoben","штовхати","B1–B2"],["schneiden","schnitt","hat geschnitten","різати","B1–B2"],["schweigen","schwieg","hat geschwiegen","мовчати","B1–B2"],["sinken","sank","ist gesunken","опускатися; падати","B1–B2"],["springen","sprang","ist gesprungen","стрибати","B1–B2"],["stehlen","stahl","hat gestohlen","красти","B1–B2"],["streiten","stritt","hat gestritten","сперечатися","B1–B2"],["treiben","trieb","hat getrieben","гнати; займатися","B1–B2"],["übertreiben","übertrieb","hat übertrieben","перебільшувати","B1–B2"],["verbergen","verbarg","hat verborgen","приховувати","B1–B2"],["vergleichen","verglich","hat verglichen","порівнювати","B1–B2"],["verschwinden","verschwand","ist verschwunden","зникати","B1–B2"],["wachsen","wuchs","ist gewachsen","рости","B1–B2"],["werfen","warf","hat geworfen","кидати","B1–B2"],["zwingen","zwang","hat gezwungen","змушувати","B1–B2"],["bieten","bot","hat geboten","пропонувати","B1–B2"],["binden","band","hat gebunden","зв'язувати","B1–B2"],["bitten","bat","hat gebeten","просити","B1–B2"],["brechen","brach","hat gebrochen","ламати","B1–B2"],["brennen","brannte","hat gebrannt","горіти","B1–B2"],["fangen","fing","hat gefangen","ловити","B1–B2"],["fliegen","flog","ist geflogen","літати","B1–B2"],["fliehen","floh","ist geflohen","тікати","B1–B2"],["frieren","fror","hat gefroren","мерзнути","B1–B2"],["heben","hob","hat gehoben","піднімати","B1–B2"],["klingen","klang","hat geklungen","звучати","B1–B2"],["lügen","log","hat gelogen","брехати","B1–B2"],["reißen","riss","hat gerissen","рвати","B1–B2"],["schlagen","schlug","hat geschlagen","бити","B1–B2"],["schmelzen","schmolz","ist/hat geschmolzen","танути; плавити","B1–B2"],["schwimmen","schwamm","ist geschwommen","плавати","B1–B2"],["singen","sang","hat gesungen","співати","B1–B2"],["sinken","sank","ist gesunken","знижуватися","B1–B2"],["stechen","stach","hat gestochen","колоти","B1–B2"],["sterben","starb","ist gestorben","помирати","B1–B2"],["verzeihen","verzieh","hat verziehen","пробачати","B1–B2"],["weisen","wies","hat gewiesen","вказувати","B1–B2"],["werben","warb","hat geworben","рекламувати; залучати","B1–B2"],["wenden","wandte/wendete","hat gewandt/gewendet","повертати; звертатися","B1–B2"]
+];
+let level='A1',topic='Усі',cardIndex=0,flipped=false,verbFilter='Усі',currentVerb=null;
+let known=JSON.parse(localStorage.getItem('da_known')||'[]'),favs=JSON.parse(localStorage.getItem('da_favs')||'[]'),right=+(localStorage.getItem('da_right')||0);
+const $=id=>document.getElementById(id);const all=()=>Object.values(vocab).flat();const key=w=>w.level+'|'+w.de;
+function save(){localStorage.setItem('da_known',JSON.stringify(known));localStorage.setItem('da_favs',JSON.stringify(favs));localStorage.setItem('da_right',right);stats()}
+function speak(t){if(!('speechSynthesis'in window)){alert('Озвучення не підтримується браузером.');return}speechSynthesis.cancel();let u=new SpeechSynthesisUtterance(t);u.lang='de-DE';u.rate=.88;speechSynthesis.speak(u)}
+function stats(){ $('totalKnown').textContent=known.length;$('sKnown').textContent=known.length;$('sFav').textContent=favs.length;$('sQuiz').textContent=right;$('sStreak').textContent=tasks.filter((_,i)=>dailyDone.includes(i)).length+'/4';$('levelProgress').innerHTML=Object.keys(vocab).map(l=>{let n=vocab[l].filter(w=>known.includes(key(w))).length;return `<p><b>${l}</b> · ${n}/${vocab[l].length} слів</p><div class="bar"><i style="width:${n/vocab[l].length*100}%"></i></div>`}).join('')}
+function renderLevels(){$('levels').innerHTML=Object.keys(vocab).map(l=>`<button class="level ${l===level?'active':''}" data-l="${l}"><small>${({A1:'Початковий',A2:'Елементарний',B1:'Середній',B2:'Вище середнього'})[l]}</small><b>${l}</b><small>${vocab[l].length} слів</small><div class="bar"><i style="width:${vocab[l].filter(w=>known.includes(key(w))).length/vocab[l].length*100}%"></i></div></button>`).join('');document.querySelectorAll('[data-l]').forEach(b=>b.onclick=()=>{level=b.dataset.l;topic='Усі';cardIndex=0;renderVocab()})}
+function filteredWords(){let q=$('search').value.toLowerCase();return vocab[level].filter(w=>(topic==='Усі'||w.topic===topic)&&(!q||(w.de+' '+w.uk+' '+w.ex).toLowerCase().includes(q)))}
+function renderVocab(){renderLevels();$('dictTitle').textContent='Слова рівня '+level;let topics=['Усі',...new Set(vocab[level].map(w=>w.topic))];$('topics').innerHTML=topics.map(t=>`<button class="chip ${topic===t?'active':''}" data-topic="${t}">${t}</button>`).join('');document.querySelectorAll('[data-topic]').forEach(b=>b.onclick=()=>{topic=b.dataset.topic;cardIndex=0;renderVocab()});let ws=filteredWords();$('wordList').innerHTML=ws.length?ws.map(w=>`<div class="entry"><div><strong>${w.de}</strong><small>${w.uk} · ${w.topic}</small><small><i>${w.ex}</i> — ${w.exuk}</small></div><div class="actions"><button class="mini" title="Вимова" data-say="${w.de}">🔊</button><button class="mini" title="Вибране" data-fav="${w.de}">${favs.includes(key(w))?'★':'☆'}</button><button class="mini" title="Вивчено" data-known="${w.de}">${known.includes(key(w))?'✓':'＋'}</button></div></div>`).join(''):'<div class="empty">Нічого не знайдено.</div>';document.querySelectorAll('[data-say]').forEach(b=>b.onclick=()=>speak(b.dataset.say));document.querySelectorAll('[data-fav]').forEach(b=>b.onclick=()=>{let w=ws.find(x=>x.de===b.dataset.fav);favs=favs.includes(key(w))?favs.filter(x=>x!==key(w)):[...favs,key(w)];save();renderVocab()});document.querySelectorAll('[data-known]').forEach(b=>b.onclick=()=>{let w=ws.find(x=>x.de===b.dataset.known);known=known.includes(key(w))?known.filter(x=>x!==key(w)):[...known,key(w)];save();renderVocab()});renderCard(ws)}
+function renderCard(ws=filteredWords()){if(!ws.length){$('flashWord').textContent='Немає слів';$('flashSub').textContent='Зміни тему або пошуковий запит';return}cardIndex=(cardIndex+ws.length)%ws.length;let w=ws[cardIndex];$('flashHint').textContent=flipped?'ПЕРЕКЛАД ТА ПРИКЛАД':'НІМЕЦЬКЕ СЛОВО';$('flashWord').textContent=flipped?w.uk:w.de;$('flashSub').textContent=flipped?w.ex+' — '+w.exuk:'Натисни «Показати переклад»';$('flip').textContent=flipped?'Сховати':'Показати переклад'}
+function renderVerbs(){let q=$('verbSearch').value.toLowerCase();let rows=verbs.filter(v=>(verbFilter==='Усі'||v[4]===verbFilter||(verbFilter==='Вибрані'&&favs.includes('verb|'+v[0])))&&(v.join(' ').toLowerCase().includes(q)));$('verbRows').innerHTML=rows.map(v=>`<tr><td><b>${v[0]}</b></td><td>${v[1]}</td><td>${v[2]}</td><td>${v[3]}</td><td><button class="mini" data-vfav="${v[0]}">${favs.includes('verb|'+v[0])?'★':'☆'}</button><button class="mini" data-vsay="${v[0]}">🔊</button></td></tr>`).join('')||'<tr><td colspan="5">Нічого не знайдено</td></tr>';document.querySelectorAll('[data-vfav]').forEach(b=>b.onclick=()=>{let k='verb|'+b.dataset.vfav;favs=favs.includes(k)?favs.filter(x=>x!==k):[...favs,k];save();renderVerbs()});document.querySelectorAll('[data-vsay]').forEach(b=>b.onclick=()=>speak(b.dataset.vsay))}
+document.querySelectorAll('[data-vfilter]').forEach(b=>b.onclick=()=>{verbFilter=b.dataset.vfilter;document.querySelectorAll('[data-vfilter]').forEach(x=>x.classList.toggle('active',x===b));renderVerbs()});
+let quizWord=null,answered=false;function question(){let pool=vocab[level];quizWord=pool[Math.floor(Math.random()*pool.length)];answered=false;$('quizLevel').textContent='Рівень '+level+' · '+quizWord.topic;$('question').textContent='Що означає «'+quizWord.de+'»?';$('feedback').textContent='';let opts=[quizWord.uk];while(opts.length<4){let x=pool[Math.floor(Math.random()*pool.length)].uk;if(!opts.includes(x))opts.push(x)}opts.sort(()=>Math.random()-.5);$('answers').innerHTML=opts.map(x=>`<button class="answer">${x}</button>`).join('');document.querySelectorAll('.answer').forEach(b=>b.onclick=()=>{if(answered)return;answered=true;if(b.textContent===quizWord.uk){b.classList.add('correct');$('feedback').textContent='Правильно! Sehr gut! 🎉';right++;if(!known.includes(key(quizWord)))known.push(key(quizWord));save()}else{b.classList.add('wrong');$('feedback').textContent='Правильна відповідь: '+quizWord.uk;document.querySelectorAll('.answer').forEach(x=>{if(x.textContent===quizWord.uk)x.classList.add('correct')})}})}
+const tasks=['Повтори 10 карток зі свого рівня.','Вивчи 5 нових слів і приклади до них.','Повтори 5 неправильних дієслів уголос.','Пройди мінітест і перевір помилки.'];let dailyDone=JSON.parse(localStorage.getItem('da_daily')||'[]'),dayKey=new Date().toISOString().slice(0,10),savedDay=localStorage.getItem('da_day');if(savedDay!==dayKey){dailyDone=[];localStorage.setItem('da_day',dayKey);localStorage.setItem('da_daily','[]')}
+function renderDaily(){$('dailyTasks').innerHTML=tasks.map((t,i)=>`<label class="task ${dailyDone.includes(i)?'done':''}"><input type="checkbox" data-task="${i}" ${dailyDone.includes(i)?'checked':''}><span><b>${t}</b><small>${['5–7 хвилин','5–10 хвилин','5 хвилин','3–5 хвилин'][i]}</small></span></label>`).join('');document.querySelectorAll('[data-task]').forEach(c=>c.onchange=()=>{let i=+c.dataset.task;dailyDone=c.checked?[...dailyDone,i]:dailyDone.filter(x=>x!==i);localStorage.setItem('da_daily',JSON.stringify(dailyDone));renderDaily();stats()});$('dailyProgress').textContent=`Виконано ${dailyDone.length} із 4 завдань.`}
+document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>{document.querySelectorAll('[data-tab]').forEach(x=>x.classList.toggle('active',x===b));document.querySelectorAll('.section').forEach(x=>x.classList.toggle('active',x.id===b.dataset.tab));if(b.dataset.tab==='verbs')renderVerbs();if(b.dataset.tab==='progress')stats()});
+$('search').oninput=()=>renderVocab();$('verbSearch').oninput=renderVerbs;$('flip').onclick=()=>{flipped=!flipped;renderCard()};$('flash').onclick=()=>{flipped=!flipped;renderCard()};$('prev').onclick=()=>{cardIndex--;flipped=false;renderCard()};$('next').onclick=()=>{cardIndex++;flipped=false;renderCard()};$('nextQuestion').onclick=question;$('resetDaily').onclick=()=>{dailyDone=[];localStorage.setItem('da_daily','[]');renderDaily();stats()};
+renderVocab();renderVerbs();question();renderDaily();stats();
+</script></body></html>
